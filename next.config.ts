@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 // Example concept sites live as self-contained HTML in public/examples/
 // and are served at clean top-level URLs (e.g. /resort).
-const exampleSites = ["resort", "store", "shop", "pharmacy", "preschool"];
+const exampleSites = ["resort", "store", "shop", "pharmacy", "preschool", "tiffin", "airbnb"];
 
 const nextConfig: NextConfig = {
   // Allow dev resources (HMR) when the site is opened via the LAN IP instead of localhost.
